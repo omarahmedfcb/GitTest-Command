@@ -1,5 +1,11 @@
 h1 {
   color: red;
+  transition: all 0.5s;
+}
+
+div:hover h1 {
+  font-size: 4rem;
+  color: green;
 }
 
 p {
