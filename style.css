@@ -6,3 +6,13 @@
   align-items: center;
   gap: 1rem;
 }
+
+#btn {
+  all: unset;
+  display: inline-block;
+  background-color: darkblue;
+  padding: 1rem 2rem;
+  color: white;
+  border-radius: 1rem;
+  cursor: pointer;
+}
