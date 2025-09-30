@@ -1,13 +1,8 @@
-h1 {
-  color: red;
-  transition: all 0.5s;
-}
-
-div:hover h1 {
-  font-size: 4rem;
-  color: green;
-}
-
-p {
-  color: blue;
+.header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
 }
